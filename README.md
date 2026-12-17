@@ -10,6 +10,7 @@ Plain HTML, CSS and JS, no build step. Preview with `python3 -m http.server` and
 - **Security:** strict Content-Security-Policy (no inline script/style, no third-party hosts), self-hosted fonts, headers in `_headers` (Netlify/Cloudflare) and `vercel.json`. Forms have a honeypot and client-side checks and send nothing (demo). Wire to a real endpoint and validate on the server before launch.
 
 ## Pain points it answers
+- The building still carries a big 'Cougar Country' mural, so the name on the sign is confusing; the site tells people what to look for.
 - 15+ years with nothing online but a Maps pin: a simple, warm site with services and a big call button.
 - No services or hours anywhere people search: services grid + live open/closed.
 - Owner-operator size: no booking software needed, everything routes to the phone.
@@ -19,6 +20,6 @@ Young Serif + Mulish. Lilac, aubergine and marigold, highlighter headline, illus
 
 ## To confirm (marked * on the site)
 - Every service (none listed publicly).
-- 'One chair' and that Delia is the stylist.
+- Team size: reviews mention 'both ladies' and a Spanish-speaking stylist.
 - 15+ years (from the lead list).
-- Photos: Chrome went offline before any could be pulled; hero is an illustration and the About photo is a placeholder.
+- Photos are from the public Google listing; the shampoo photo is assumed to be Delia.
